@@ -48,7 +48,8 @@ Clicking on the badge itself will display a description of what each status mean
 
 ***
 Example of issue hint:
-<img width="350" alt="Screen Shot 2022-04-27 at 11 46 07 AM" src="https://user-images.githubusercontent.com/23092057/165598314-38f5ad57-6175-4630-a3b8-afa131201369.png">
+<img width="349" alt="Screen Shot 2022-05-12 at 6 53 16 AM" src="https://user-images.githubusercontent.com/23092057/168091363-0cb87bc0-7f49-4475-82cd-f2450c5d404a.png">
+
 ***
 
 ## How often are these checks performed?
