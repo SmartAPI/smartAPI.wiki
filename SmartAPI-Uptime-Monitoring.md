@@ -23,6 +23,10 @@ Only if you specify them as such.  We can test a multiple combination of specifi
 
 In some instances there may be an endpoint that requires a parameter that is dynamically generated (eg. async IDs) or you are unable to provide for some reason. For this kind of instances you can mark the parameter or body as **required** and **NOT** provide it. This particular scenario is skipped and it will not interfere with the overall score _as long as other endpoints **pass**_.
 
+## What if my endpoint works but takes a long time to respond?
+
+We have a timeout setting of `30s`, if you believe that this will be an issue you can consider finding a faster example or follow our instructions to trigger a **skip** action as detailed above.
+
 ## What statuses can you expect from an OpenAPI V3 registered item?
 
 * <img width="127" alt="Screen Shot 2022-04-27 at 11 14 26 AM" src="https://user-images.githubusercontent.com/23092057/165592597-ed266d5c-503d-4d8a-98a2-53c6dd2b7777.png"> If any endpoint required a body or parameters and they were not included as examples, or providing an untestable endpoint eg. specified but not implemented.
